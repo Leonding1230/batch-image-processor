@@ -27,18 +27,12 @@ BatchImageProcessor.exe
 ## 从源码运行
 
 ```powershell
-cd "E:\AI WORK\Software\batch-image-processor"
+cd batch-image-processor
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 python app.py
-```
-
-## 测试
-
-```powershell
-python -m unittest discover -s tests
 ```
 
 ## 打包 Windows 程序
